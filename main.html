@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link href="output.css" rel="stylesheet">
+</head>
+
+<body class="bg-slate-800 min-h-screen flex justify-center items-center px-4">
+
+    <!-- KEEPING DESKTOP SAME -->
+    <div class="w-[90%] sm:w-102 sm:h-120 flex-row max-w-[375px] sm:mt-10">
+
+        <!-- TOP -->
+        <div id="txt"
+        class="text-white flex justify-between items-end mb-5 sm:mb-4">
+
+            <p class="font-bold text-white text-4xl sm:text-2xl leading-none">
+                calc
+            </p>
+
+            <div class="flex items-end sm:items-center gap-4">
+
+                <p class="text-[11px] sm:mt-4 sm:text-base tracking-[2px]">
+                    THEME
+                </p>
+
+                <div id="themetg"
+                class="flex flex-col items-center">
+
+                    <!-- 1 2 3 -->
+                    <div class="flex gap-2 text-[11px] sm:text-xs mb-1">
+                        <span>1</span>
+                        <span>2</span>
+                        <span>3</span>
+                    </div>
+
+                    <!-- TOGGLE -->
+                    <div id="tgbg"
+                    class="bg-slate-900 w-16 h-6 rounded-full flex items-center px-1">
+
+                        <div id="tg"
+                        class="bg-red-600 cursor-pointer hover:bg-red-400 w-4 h-4 rounded-full transition-all duration-300">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- DISPLAY -->
+        <div id="display"
+        class="bg-slate-950 text-white text-5xl mb-5 sm:mb-3 h-28 sm:h-24 py-6 pr-5 sm:pr-4 font-bold rounded-xl sm:rounded-lg text-right flex items-center justify-end">
+
+            0
+
+        </div>
+
+        <!-- BUTTONS -->
+        <div id="btns"
+        class="grid grid-cols-4 gap-4 sm:gap-5 px-5 py-5 sm:px-5 sm:py-4 rounded-xl sm:rounded-md bg-slate-900">
+
+            <!-- ROW 1 -->
+            <button class="bg-gray-200 h-16 sm:h-auto shadow-md shadow-gray-500/50 active:shadow-lg hover:bg-white cursor-pointer rounded-lg sm:rounded-md font-bold text-slate-800 text-4xl sm:text-2xl btn">
+                7
+            </button>
+
+            <button class="bg-gray-200 h-16 sm:h-auto shadow-md shadow-gray-500/50 active:shadow-lg hover:bg-white cursor-pointer rounded-lg sm:rounded-md font-bold text-slate-800 text-4xl sm:text-2xl btn">
+                8
+            </button>
+
+            <button class="bg-gray-200 h-16 sm:h-auto shadow-md shadow-gray-500/50 active:shadow-lg hover:bg-white cursor-pointer rounded-lg sm:rounded-md font-bold text-slate-800 text-4xl sm:text-2xl btn">
+                9
+            </button>
+
+            <button id="del"
+            class="bg-slate-700 h-16 sm:h-auto shadow-md shadow-slate-500 active:shadow-lg hover:bg-slate-500 cursor-pointer rounded-lg sm:rounded-md font-bold text-white text-xl sm:text-base btn">
+                DEL
+            </button>
+
+            <!-- ROW 2 -->
+            <button class="bg-gray-200 h-16 sm:h-auto shadow-md shadow-gray-500/50 active:shadow-lg hover:bg-white cursor-pointer rounded-lg sm:rounded-md font-bold text-slate-800 text-4xl sm:text-2xl btn">
+                4
+            </button>
+
+            <button class="bg-gray-200 h-16 sm:h-auto shadow-md shadow-gray-500/50 active:shadow-lg hover:bg-white cursor-pointer rounded-lg sm:rounded-md font-bold text-slate-800 text-4xl sm:text-2xl btn">
+                5
+            </button>
+
+            <button class="bg-gray-200 h-16 sm:h-auto shadow-md shadow-gray-500/50 active:shadow-lg hover:bg-white cursor-pointer rounded-lg sm:rounded-md font-bold text-slate-800 text-4xl sm:text-2xl btn">
+                6
+            </button>
+
+            <button class="bg-gray-200 h-16 sm:h-auto shadow-md shadow-gray-500/50 active:shadow-lg hover:bg-white cursor-pointer rounded-lg sm:rounded-md font-bold text-slate-800 text-4xl sm:text-2xl btn">
+                +
+            </button>
+
+            <!-- ROW 3 -->
+            <button class="bg-gray-200 h-16 sm:h-auto shadow-md shadow-gray-500/50 active:shadow-lg hover:bg-white cursor-pointer rounded-lg sm:rounded-md font-bold text-slate-800 text-4xl sm:text-2xl btn">
+                1
+            </button>
+
+            <button class="bg-gray-200 h-16 sm:h-auto shadow-md shadow-gray-500/50 active:shadow-lg hover:bg-white cursor-pointer rounded-lg sm:rounded-md font-bold text-slate-800 text-4xl sm:text-2xl btn">
+                2
+            </button>
+
+            <button class="bg-gray-200 h-16 sm:h-auto shadow-md shadow-gray-500/50 active:shadow-lg hover:bg-white cursor-pointer rounded-lg sm:rounded-md font-bold text-slate-800 text-4xl sm:text-2xl btn">
+                3
+            </button>
+
+            <button class="bg-gray-200 h-16 sm:h-auto shadow-md shadow-gray-500/50 active:shadow-lg hover:bg-white cursor-pointer rounded-lg sm:rounded-md font-bold text-slate-800 text-4xl sm:text-2xl btn">
+                -
+            </button>
+
+            <!-- ROW 4 -->
+            <button class="bg-gray-200 h-16 sm:h-auto shadow-md shadow-gray-500/50 active:shadow-lg hover:bg-white cursor-pointer rounded-lg sm:rounded-md font-bold text-slate-800 text-4xl sm:text-2xl btn">
+                .
+            </button>
+
+            <button class="bg-gray-200 h-16 sm:h-auto shadow-md shadow-gray-500/50 active:shadow-lg hover:bg-white cursor-pointer rounded-lg sm:rounded-md font-bold text-slate-800 text-4xl sm:text-2xl btn">
+                0
+            </button>
+
+            <button class="bg-gray-200 h-16 sm:h-auto shadow-md shadow-gray-500/50 active:shadow-lg hover:bg-white cursor-pointer rounded-lg sm:rounded-md font-bold text-slate-800 text-4xl sm:text-2xl btn">
+                /
+            </button>
+
+            <button class="bg-gray-200 h-16 sm:h-auto shadow-md shadow-gray-500/50 active:shadow-lg hover:bg-white cursor-pointer rounded-lg sm:rounded-md font-bold text-slate-800 text-4xl sm:text-2xl btn">
+                *
+            </button>
+
+            <!-- LAST -->
+            <button id="res"
+            class="bg-slate-700 h-16 sm:h-auto shadow-md shadow-slate-500 active:shadow-lg hover:bg-slate-500 rounded-lg sm:rounded-md text-white font-bold col-span-2 text-xl sm:text-base btn">
+                RESET
+            </button>
+
+            <button id="eqbtn"
+            class="bg-red-600 h-16 sm:h-auto shadow-md shadow-red-900 active:shadow-lg hover:bg-red-400 cursor-pointer col-span-2 rounded-lg sm:rounded-md text-white text-4xl sm:text-2xl font-bold btn">
+                =
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="logic.js"></script>
+
+</body>
+</html>
